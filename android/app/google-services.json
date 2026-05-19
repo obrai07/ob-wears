@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "203190913927",
+    "project_id": "ob-wears",
+    "storage_bucket": "ob-wears.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:203190913927:android:fe8258e220949348b96122",
+        "android_client_info": {
+          "package_name": "com.example.new_app2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkCUnaWgjDraKOyIsOIxDVBs9PZ5eLR6Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
